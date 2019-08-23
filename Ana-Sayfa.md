@@ -1,7 +1,7 @@
 # Memorize
 
 <p align="center">
-    <img src="Pictures/logo.png" alt="logo"> 
+    <img src="https://raw.githubusercontent.com/volkankahraman/Memorize/master/Pictures/logo.png" alt="logo"> 
 </p>
     
 Link: https://yazilimyapimi.herokuapp.com/
@@ -22,7 +22,3 @@ Sözcükler eklenirken sözcükler ile ilgili aşşağıdaki bilgiler gerekmekte
 
 Proje geliştirilirken <a href="https://materializecss.com/">Materialize Css</a> Framework'ü
     ve <a href="https://nodejs.org/">Node Js</a> Platformunun Express kütüphanesinden yararlanılmıştır.
-<img src="https://raw.githubusercontent.com/volkankahraman/Memorize/master/Pictures/Screenshot1.png" alt="Screenshot 1" width="405"/>
-<img src="https://raw.githubusercontent.com/volkankahraman/Memorize/master/Pictures/Screenshot2.png" alt="Screenshot 2" width="405"/>
-<img src="https://raw.githubusercontent.com/volkankahraman/Memorize/master/Pictures/Screenshot3.png" alt="Screenshot 3" width="405"/>
-<img src="https://raw.githubusercontent.com/volkankahraman/Memorize/master/Pictures/Screenshot4.png" alt="Screenshot 4" width="405"/>
